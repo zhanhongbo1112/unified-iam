@@ -7,6 +7,15 @@
     <pluginGroup>org.jenkins-ci.tools</pluginGroup>
   </pluginGroups>
 
+  <mirrors>
+    <mirror>
+      <id>tencent-maven</id>
+      <name>Tencent Cloud Maven Mirror</name>
+      <url>https://mirrors.cloud.tencent.com/maven/</url>
+      <mirrorOf>central</mirrorOf>
+    </mirror>
+  </mirrors>
+
   <profiles>
     <profile>
       <id>jboss-public-repository</id>
